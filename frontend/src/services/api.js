@@ -10,8 +10,8 @@
 
 import axios from 'axios'
 
-// Base URL — Vite proxy forwards /api/* to localhost:5001
-const API_BASE = '/api'
+// Base URL — Point to Render deployed backend, falling back to local for dev
+const API_BASE = import.meta.env.VITE_API_URL || 'https://onboarding-intelligence-platform.onrender.com/api'
 
 // Create an Axios instance with shared config
 const api = axios.create({

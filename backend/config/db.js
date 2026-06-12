@@ -10,9 +10,8 @@ const connectDB = async () => {
   try {
     // Connect to the local MongoDB instance.
     // The database name is "onboarding_intelligence".
-    const conn = await mongoose.connect(
-      "mongodb://localhost:27017/onboarding_intelligence"
-    );
+    const uri = process.env.MONGO_URI || "mongodb://localhost:27017/onboarding_intelligence";
+    const conn = await mongoose.connect(uri);
 
     console.log(`✅ MongoDB Connected: ${conn.connection.host}`);
   } catch (error) {
