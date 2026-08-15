@@ -125,3 +125,23 @@ The included sample data has intentional patterns for the ML model and AI to dis
 | POST | `/api/projects/:projectId/ml/train` | Train Python ML model |
 | POST | `/api/projects/:projectId/ml/predict` | Single user prediction |
 | GET | `/api/projects/:projectId/ml/high-risk-users` | Batch prediction for project |
+
+## Screenshots
+![alt text](<Screenshot 2026-08-15 at 16.50.28.png>)
+![alt text](<Screenshot 2026-08-15 at 16.50.41.png>)
+![alt text](<Screenshot 2026-08-15 at 16.50.51.png>)
+![alt text](<Screenshot 2026-08-15 at 16.51.01.png>)
+![alt text](<Screenshot 2026-08-15 at 16.51.11.png>)
+![alt text](<Screenshot 2026-08-15 at 16.51.26.png>)
+![alt text](<Screenshot 2026-08-15 at 16.51.41.png>)
+![alt text](<Screenshot 2026-08-15 at 16.51.53.png>)
+![alt text](<Screenshot 2026-08-15 at 16.52.02.png>)
+![alt text](<Screenshot 2026-08-15 at 16.52.20.png>)
+![alt text](<Screenshot 2026-08-15 at 16.52.29.png>)
+![alt text](<Screenshot 2026-08-15 at 16.52.38.png>)
+![alt text](<Screenshot 2026-08-15 at 16.52.51.png>)
+![alt text](<Screenshot 2026-08-15 at 16.53.35.png>)
+![alt text](<Screenshot 2026-08-15 at 16.53.44.png>)
+![alt text](<Screenshot 2026-08-15 at 16.53.58.png>)
+![alt text](<Screenshot 2026-08-15 at 16.55.16.png>)
+![alt text](<Screenshot 2026-08-15 at 16.55.28.png>)
